@@ -12,7 +12,7 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 const MONGO_URI =
   process.env.MONGO_URI ||
-  "mongodb+srv://hariscp_db_user:oZP8Pbkj6Q9oNxXg@cluster0.mcvavwf.mongodb.net/telemedicine";
+  "GIVE YOUR MONGO URI HERE";
 
 // ─── Middleware ──────────────────────────────────────────────
 app.use(

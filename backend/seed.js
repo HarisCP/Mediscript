@@ -2,7 +2,7 @@ const mongoose = require("mongoose");
 const Prescription = require("./models/Prescription");
 
 const MONGO_URI =
-  "mongodb+srv://hariscp_db_user:oZP8Pbkj6Q9oNxXg@cluster0.mcvavwf.mongodb.net/telemedicine";
+  "GIVE YOUR MONGO URI HERE";
 
 const samplePrescriptions = [
   {
